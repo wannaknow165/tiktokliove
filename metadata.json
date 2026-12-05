@@ -1,0 +1,6 @@
+{
+  "name": "TikTok LIVE Studio Web",
+  "description": "Professional web edition of TikTok LIVE Studio featuring multi-source streaming, portrait and landscape canvas preview, real camera/screen capture, simulated interactive live chat, dynamic gifts, and stream management tools.",
+  "requestFramePermissions": ["camera", "microphone", "display-capture"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
